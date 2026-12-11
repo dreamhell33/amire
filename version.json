@@ -1,7 +1,7 @@
 {
-  "versionCode": 18,
-  "versionName": "1.9.5",
-  "url": "https://github.com/dreamhell33/amire/releases/download/v1.9.5/amire.apk",
-  "sha256": "22763a398edfa02c70940f49b6377cde1cd65b3a219e958bbfd87e18cf0d5081",
-  "notas": "Mejoras menores y de privacidad."
+  "versionCode": 31,
+  "versionName": "2.0.11",
+  "url": "https://github.com/dreamhell33/amire/releases/download/v2.0.11/amire.apk",
+  "sha256": "ea701d3b8bd37aec5297a4c37b0e8acb6422ef9bd0fab054d91b43b6ae0015cd",
+  "notas": "Menús más simples, nueva Caja de esperanza y mejor acompañamiento en crisis."
 }
