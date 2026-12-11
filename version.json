@@ -1,7 +1,7 @@
 {
-  "versionCode": 17,
-  "versionName": "1.9.4",
-  "url": "https://github.com/dreamhell33/amire/releases/download/v1.9.4/amire.apk",
-  "sha256": "1a3c18e7e3d0dc628adcc7506f9ffc97f4ea2fa79af088ca28a1af6ab5b58ca8",
-  "notas": "Ahora Amire se actualiza sola: te avisa cuando hay una versión nueva y la instala con un toque."
+  "versionCode": 18,
+  "versionName": "1.9.5",
+  "url": "https://github.com/dreamhell33/amire/releases/download/v1.9.5/amire.apk",
+  "sha256": "22763a398edfa02c70940f49b6377cde1cd65b3a219e958bbfd87e18cf0d5081",
+  "notas": "Mejoras menores y de privacidad."
 }
