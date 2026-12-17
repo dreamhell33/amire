@@ -1,7 +1,7 @@
 {
-  "versionCode": 34,
-  "versionName": "2.0.14",
-  "url": "https://github.com/dreamhell33/amire/releases/download/v2.0.14/amire.apk",
-  "sha256": "48012ae0b137fa872dba03c860940de2242cc3e479ca9471c230f00e4849dd3f",
-  "notas": "Historial tocable con el detalle de cada día, sonidos más claros y nuevos (playa y pájaros), la sección de actualización siempre visible y Amire ahora es totalmente gratis."
+  "versionCode": 35,
+  "versionName": "2.0.15",
+  "url": "https://github.com/dreamhell33/amire/releases/download/v2.0.15/amire.apk",
+  "sha256": "3d5c6094d7dd0dacb82334f11738d4c1dd3a832b8a8e8280b913188695ffeee1",
+  "notas": "Nuevas secciones de aviso legal, privacidad y fuentes; buscador de líneas de atención por municipio; ruta visual para saber qué hacer y a dónde ir; cómo ayudar a alguien y apoyo a personas mayores; y el botón de ayuda siempre visible."
 }
